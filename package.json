@@ -1,0 +1,19 @@
+{
+  "name": "4youadmin",
+  "version": "1.0.0",
+  "description": "4You Broadband Admin Portal - Full Stack Application",
+  "main": "index.js",
+  "scripts": {
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": ["broadband", "admin", "MERN"],
+  "author": "4You Broadband",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
